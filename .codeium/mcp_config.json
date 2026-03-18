@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('@playwright/mcp').startServer()"
+      ],
+      "alwaysAllow": [],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

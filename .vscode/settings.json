@@ -1,0 +1,14 @@
+{
+  "[github-copilot]": {
+    "github.copilot.mcp.enabled": true
+  },
+  "github.copilot.mcp.mcpServers": {
+    "playwright": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('@playwright/mcp').startServer()"
+      ]
+    }
+  }
+}
